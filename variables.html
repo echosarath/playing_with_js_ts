@@ -1,0 +1,20 @@
+<html>
+    <head>Head: Playing with variables</head>
+    <body>
+        <script>
+            // var make the variable scope - local
+            var a = 5
+            // without var the variable scope is global
+            b = 10
+            console.log("Initial values:", " a:" + a + ", b: "+b)
+            function sample() {
+                console.log("Inside function before initialization:", " a:" + a + ", b: "+b)
+                var a = 15
+                b = 20
+                console.log("Inside function after initialization:", " a:" + a + ", b: "+b)
+            }
+            sample()
+            console.log("After function:", " a:" + a + ", b: "+b)
+        </script>
+    </body>
+</html>
