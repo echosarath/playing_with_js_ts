@@ -1,0 +1,24 @@
+// declaratrion of variables
+// var [identifier] : [type-annotation] = value;
+var usrNme = "Sarath";
+console.log("usrNme: " + usrNme);
+// type annotation is optional
+// TypeScript will infer the type based on the first value assigned to the variable
+// typeof => to check the type of a variable
+var age = 27;
+console.log("age: " + age);
+console.log(typeof (age));
+// null and undefined are also types in TypeScript
+var usrStatus = null;
+console.log("usrStatus: " + usrStatus);
+console.log(typeof (usrStatus));
+var address = undefined;
+console.log("address: " + address);
+console.log(typeof (address));
+// Any type is the super type of all types in TypeScript. It can hold any value and can be assigned to any other type.
+var anyValue = "This is a string";
+console.log("anyValue: " + anyValue);
+console.log(typeof (anyValue));
+anyValue = 42;
+console.log("anyValue: " + anyValue);
+console.log(typeof (anyValue));
