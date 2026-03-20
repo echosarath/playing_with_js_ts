@@ -29,6 +29,15 @@ anyValue = 42
 console.log("anyValue: "+anyValue)
 console.log(typeof(anyValue))
 
+// Type assertion in TypeScript
+// This is comparable to type casting in other languages
+var numString = "42"
+console.log("numString: "+numString)
+console.log(typeof(numString))
+
+var numValue: number = Number(numString)
+console.log("numValue: "+numValue)
+console.log(typeof(numValue))
 
 /*
 Output:
@@ -44,5 +53,9 @@ anyValue: This is a string
 string
 anyValue: 42
 number
+numString: 42
+string
+numValue: 42
+numbe
 
 */
